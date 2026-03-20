@@ -1,0 +1,10 @@
+[project]
+name = "vfa"
+version = "0.1.0"
+description = "VFA escrow system verification with Z3"
+requires-python = ">=3.8"
+dependencies = [
+    "z3-solver>=4.15.4.0",
+]
+
+
